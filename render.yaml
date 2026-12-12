@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: incident-log-analyzer
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: MODEL_NAME
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: MAX_INPUT_BYTES
+        sync: false
+      - key: RATE_LIMIT
+        sync: false
