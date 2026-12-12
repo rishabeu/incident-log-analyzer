@@ -1,0 +1,58 @@
+{
+  "incident_01": {
+    "root_cause": "DB connection pool exhausted",
+    "description": "Pool exhausted: all connections checked out",
+    "keywords": [
+      "pool exhausted"
+    ]
+  },
+  "incident_02": {
+    "root_cause": "Slow query after a deploy",
+    "description": "Deploy completed; query plan regression: sequential scan",
+    "keywords": [
+      "slow query"
+    ]
+  },
+  "incident_03": {
+    "root_cause": "Short network interruption to the DB",
+    "description": "DB network interruption: connection reset by peer",
+    "keywords": [
+      "network interruption"
+    ]
+  },
+  "incident_04": {
+    "root_cause": "Memory leak leading to OOM kill",
+    "description": "Memory leak detected; worker OOM kill",
+    "keywords": [
+      "memory leak"
+    ]
+  },
+  "incident_05": {
+    "root_cause": "Expired TLS certificate on upstream",
+    "description": "Upstream TLS certificate expired",
+    "keywords": [
+      "certificate expired"
+    ]
+  },
+  "incident_06": {
+    "root_cause": "Redis cache outage causing a DB stampede",
+    "description": "Redis cache outage; cache miss storm",
+    "keywords": [
+      "redis"
+    ]
+  },
+  "incident_07": {
+    "root_cause": "Bad config in a deploy (missing env var)",
+    "description": "Deploy failed: missing env var PAYMENT_SECRET",
+    "keywords": [
+      "missing env"
+    ]
+  },
+  "incident_08": {
+    "root_cause": "Disk full on the log or DB volume",
+    "description": "Disk full: no space left on DB volume",
+    "keywords": [
+      "disk full"
+    ]
+  }
+}
